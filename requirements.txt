@@ -1,0 +1,11 @@
+Flask==3.0.0
+Flask-Limiter==3.5.0
+Werkzeug==3.0.1
+Pillow==10.1.0
+numpy==1.26.2
+gunicorn==21.2.0
+tensorflow
+huggingface_hub
+SQLAlchemy==2.0.30
+psycopg2-binary==2.9.9
+reportlab==4.2.0
